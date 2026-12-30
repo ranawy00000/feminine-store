@@ -24,9 +24,6 @@ jobs:
           unzip -q site.zip -d _site
           test -f _site/index.html
           echo "files: $(find _site -type f | wc -l)"
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
