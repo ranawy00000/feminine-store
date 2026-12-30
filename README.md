@@ -1,1 +1,1 @@
-feminine-store - GitHub Pages /feminine-store/ - v5
+feminine-store - GitHub Pages /feminine-store/ - v6 final
