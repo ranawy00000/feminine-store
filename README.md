@@ -1,1 +1,1 @@
-feminine-store static site - deployed to GitHub Pages at /feminine-store/
+feminine-store static site - GitHub Pages at /feminine-store/ (image paths + opening-soon patch)
