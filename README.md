@@ -1,1 +1,1 @@
-# feminine-store
+feminine-store static site (deployed to GitHub Pages)
